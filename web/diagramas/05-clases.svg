@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1224 1450" width="1224" height="1450" role="img" aria-label="Modelo de clases del dominio de encomiendas: once clases, atributos, operaciones y relaciones">
+<defs><style class="style-fonts">@font-face { font-family: Excalifont; src: url(data:font/woff2;base64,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); }</style>
+<filter id="soft" x="-15%" y="-20%" width="130%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#102c50" flood-opacity="0.09"/></filter>
+<marker id="dep" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.4" markerHeight="7.4" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#2f7d63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect width="1224" height="1450" fill="#ffffff"/>
+<text x="30" y="62" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="28" fill="#12294a">Modelo de clases del dominio</text>
+<text x="30" y="92" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#65788c">11 clases · atributos, operaciones y multiplicidades · UML 2.5</text>
+<path d="M 330 244 L 440 300" fill="none" stroke="#2f6cab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 520 L 440 380" fill="none" stroke="#2f6cab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 760 L 440 460" fill="none" stroke="#2f6cab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 330 812 L 440 512" fill="none" stroke="#2f6cab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 180 934 L 180 898" fill="none" stroke="#2f6cab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 590 582 L 590 618" fill="none" stroke="#c4703a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 740 520 L 770 520 L 770 940 L 740 940" fill="none" stroke="#c4703a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 850 240 L 740 320" fill="none" stroke="#c4703a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1000 368 L 1000 404" fill="none" stroke="#c4703a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1150 220 L 1172 220 L 1172 760 L 1150 760" fill="none" stroke="#c4703a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 850 1084 L 805 1084 L 805 470 L 740 470" fill="none" stroke="#2f7d63" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#dep)"/>
+<rect x="30" y="150" width="300" height="240" rx="9" fill="#eef4fb" stroke="#2f6cab" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 39 150 H 321 A 9 9 0 0 1 330 159 V 196 H 30 V 159 A 9 9 0 0 1 39 150 Z" fill="#2f6cab" opacity="0.10"/>
+<text x="180.0" y="181" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Usuario</text>
+<line x1="30" y1="196" x2="330" y2="196" stroke="#2f6cab" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="44" y="220" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id, username: str</text>
+<text x="44" y="242" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">password_hash: str</text>
+<text x="44" y="264" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">role: Rol</text>
+<text x="44" y="286" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">email, phone, display_name</text>
+<text x="44" y="308" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">is_active: bool</text>
+<line x1="40" y1="324" x2="320" y2="324" stroke="#2f6cab" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="44" y="350" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">autenticar(clave): bool</text>
+<text x="44" y="372" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">esCliente(): bool</text>
+<rect x="30" y="426" width="300" height="218" rx="9" fill="#eef4fb" stroke="#2f6cab" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 39 426 H 321 A 9 9 0 0 1 330 435 V 472 H 30 V 435 A 9 9 0 0 1 39 426 Z" fill="#2f6cab" opacity="0.10"/>
+<text x="180.0" y="457" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Empresa</text>
+<line x1="30" y1="472" x2="330" y2="472" stroke="#2f6cab" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="44" y="496" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id: int</text>
+<text x="44" y="518" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">name: str</text>
+<text x="44" y="540" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">nit: str</text>
+<text x="44" y="562" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">phone: str</text>
+<line x1="40" y1="578" x2="320" y2="578" stroke="#2f6cab" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="44" y="604" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">validarNIT(): bool</text>
+<text x="44" y="626" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">encomiendas(): List</text>
+<rect x="30" y="680" width="300" height="218" rx="9" fill="#eef4fb" stroke="#2f6cab" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 39 680 H 321 A 9 9 0 0 1 330 689 V 726 H 30 V 689 A 9 9 0 0 1 39 680 Z" fill="#2f6cab" opacity="0.10"/>
+<text x="180.0" y="711" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Sucursal</text>
+<line x1="30" y1="726" x2="330" y2="726" stroke="#2f6cab" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="44" y="750" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id: int</text>
+<text x="44" y="772" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">name / city</text>
+<text x="44" y="794" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">address: str</text>
+<text x="44" y="816" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">ip_autorizada: str</text>
+<line x1="40" y1="832" x2="320" y2="832" stroke="#2f6cab" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="44" y="858" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">autorizarIP(ip): bool</text>
+<text x="44" y="880" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">envios(): List</text>
+<rect x="30" y="934" width="300" height="240" rx="9" fill="#eef4fb" stroke="#2f6cab" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 39 934 H 321 A 9 9 0 0 1 330 943 V 980 H 30 V 943 A 9 9 0 0 1 39 934 Z" fill="#2f6cab" opacity="0.10"/>
+<text x="180.0" y="965" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Empleado</text>
+<line x1="30" y1="980" x2="330" y2="980" stroke="#2f6cab" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="44" y="1004" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id, name</text>
+<text x="44" y="1026" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">position: str</text>
+<text x="44" y="1048" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">branch_id: FK Sucursal</text>
+<text x="44" y="1070" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">salary_cents: int</text>
+<text x="44" y="1092" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">username: str</text>
+<line x1="40" y1="1108" x2="320" y2="1108" stroke="#2f6cab" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="44" y="1134" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">calcularSueldo(): Decimal</text>
+<text x="44" y="1156" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">puedeVerSueldos(): bool</text>
+<rect x="440" y="210" width="300" height="372" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 449 210 H 731 A 9 9 0 0 1 740 219 V 256 H 440 V 219 A 9 9 0 0 1 449 210 Z" fill="#c4703a" opacity="0.10"/>
+<text x="590.0" y="241" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Encomienda</text>
+<line x1="440" y1="256" x2="740" y2="256" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="454" y="280" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id: int</text>
+<text x="454" y="302" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">origen / destino: FK Sucursal</text>
+<text x="454" y="324" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">remitente / destinatario</text>
+<text x="454" y="346" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">descripción: str</text>
+<text x="454" y="368" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">documentos: bytes (AES)</text>
+<text x="454" y="390" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">peso / precio</text>
+<text x="454" y="412" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">estado: Estado</text>
+<text x="454" y="434" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">registrado_por: str</text>
+<text x="454" y="456" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">client_user_id: FK Usuario</text>
+<text x="454" y="478" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">creado_en: datetime</text>
+<line x1="450" y1="494" x2="730" y2="494" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="454" y="520" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">registrar(datos)</text>
+<text x="454" y="542" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">cambiarEstado(estado)</text>
+<text x="454" y="564" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">calcularTarifa(): int</text>
+<rect x="440" y="618" width="300" height="218" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 449 618 H 731 A 9 9 0 0 1 740 627 V 664 H 440 V 627 A 9 9 0 0 1 449 618 Z" fill="#c4703a" opacity="0.10"/>
+<text x="590.0" y="649" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Evento</text>
+<line x1="440" y1="664" x2="740" y2="664" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="454" y="688" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id, shipment_id: FK</text>
+<text x="454" y="710" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">estado: Estado</text>
+<text x="454" y="732" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">actor: str</text>
+<text x="454" y="754" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">creado_en: datetime</text>
+<line x1="450" y1="770" x2="730" y2="770" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="454" y="796" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">registrarCambio()</text>
+<text x="454" y="818" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">esEstadoFinal(): bool</text>
+<rect x="440" y="872" width="300" height="262" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 449 872 H 731 A 9 9 0 0 1 740 881 V 918 H 440 V 881 A 9 9 0 0 1 449 872 Z" fill="#c4703a" opacity="0.10"/>
+<text x="590.0" y="903" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Incidencia</text>
+<line x1="440" y1="918" x2="740" y2="918" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="454" y="942" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id, shipment_id: FK</text>
+<text x="454" y="964" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">descripción: str</text>
+<text x="454" y="986" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">severidad: Severidad</text>
+<text x="454" y="1008" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">estado: abierta | resuelta</text>
+<text x="454" y="1030" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">registrado_por: str</text>
+<text x="454" y="1052" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">creado_en: datetime</text>
+<line x1="450" y1="1068" x2="730" y2="1068" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="454" y="1094" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">resolver()</text>
+<text x="454" y="1116" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">escalar(nivel)</text>
+<rect x="850" y="150" width="300" height="218" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 859 150 H 1141 A 9 9 0 0 1 1150 159 V 196 H 850 V 159 A 9 9 0 0 1 859 150 Z" fill="#c4703a" opacity="0.10"/>
+<text x="1000.0" y="181" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Vehículo</text>
+<line x1="850" y1="196" x2="1150" y2="196" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="864" y="220" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id: int</text>
+<text x="864" y="242" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">placa: str</text>
+<text x="864" y="264" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">tipo: str</text>
+<text x="864" y="286" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">capacidad_kg: Decimal</text>
+<line x1="860" y1="302" x2="1140" y2="302" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="864" y="328" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">capacidadDisponible(): Decimal</text>
+<text x="864" y="350" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">asignarA(e): void</text>
+<rect x="850" y="404" width="300" height="262" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 859 404 H 1141 A 9 9 0 0 1 1150 413 V 450 H 850 V 413 A 9 9 0 0 1 859 404 Z" fill="#c4703a" opacity="0.10"/>
+<text x="1000.0" y="435" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">DispositivoGPS</text>
+<line x1="850" y1="450" x2="1150" y2="450" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="864" y="474" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id: int</text>
+<text x="864" y="496" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">vehicle_id: FK Vehículo</text>
+<text x="864" y="518" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">name: str</text>
+<text x="864" y="540" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">token_hash: str</text>
+<text x="864" y="562" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">creado_en: datetime</text>
+<text x="864" y="584" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">revoked: bool</text>
+<line x1="860" y1="600" x2="1140" y2="600" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="864" y="626" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">validarToken(token): bool</text>
+<text x="864" y="648" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">revocar()</text>
+<rect x="850" y="680" width="300" height="284" rx="9" fill="#fff3ea" stroke="#c4703a" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 859 680 H 1141 A 9 9 0 0 1 1150 689 V 726 H 850 V 689 A 9 9 0 0 1 859 680 Z" fill="#c4703a" opacity="0.10"/>
+<text x="1000.0" y="711" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">UbicaciónGPS</text>
+<line x1="850" y1="726" x2="1150" y2="726" stroke="#c4703a" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="864" y="750" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">vehicle_id: FK Vehículo</text>
+<text x="864" y="772" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">latitud / longitud: float</text>
+<text x="864" y="794" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">accuracy: float</text>
+<text x="864" y="816" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">captured_at / received_at</text>
+<text x="864" y="838" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">source: teléfono | GPS</text>
+<text x="864" y="860" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">source_id / label</text>
+<text x="864" y="882" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">active: bool</text>
+<line x1="860" y1="898" x2="1140" y2="898" stroke="#c4703a" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="864" y="924" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">esReciente(): bool</text>
+<text x="864" y="946" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">distanciaA(p): float</text>
+<rect x="850" y="978" width="300" height="240" rx="9" fill="#edf7f1" stroke="#2f7d63" stroke-width="2.1" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 859 978 H 1141 A 9 9 0 0 1 1150 987 V 1024 H 850 V 987 A 9 9 0 0 1 859 978 Z" fill="#2f7d63" opacity="0.10"/>
+<text x="1000.0" y="1009" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="21" fill="#12294a">Auditoría</text>
+<line x1="850" y1="1024" x2="1150" y2="1024" stroke="#2f7d63" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+<text x="864" y="1048" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">id, actor: str</text>
+<text x="864" y="1070" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">action: str</text>
+<text x="864" y="1092" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">target: str</text>
+<text x="864" y="1114" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">details: JSON</text>
+<text x="864" y="1136" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="16" fill="#33465c">creado_en: datetime</text>
+<line x1="860" y1="1152" x2="1140" y2="1152" stroke="#2f7d63" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+<text x="864" y="1178" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">registrar()</text>
+<text x="864" y="1200" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="15.5" fill="#4b5f74">consultar(filtro): List</text>
+<text x="344" y="238" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="430" y="296" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="390" y="258" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">solicita</text>
+<text x="344" y="514" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="430" y="376" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="390" y="427" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">contrata</text>
+<text x="344" y="754" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="430" y="456" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="400" y="592" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">origen</text>
+<text x="344" y="806" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="430" y="508" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="392" y="700" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">destino</text>
+<text x="170" y="922" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="190" y="922" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="582" y="606" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="602" y="606" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1..*</text>
+<text x="752" y="514" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="750" y="962" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="752" y="858" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">reporta</text>
+<text x="842" y="234" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="750" y="306" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="800" y="266" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">transporta</text>
+<text x="990" y="392" text-anchor="end" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1010" y="392" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..1</text>
+<text x="1160" y="214" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">1</text>
+<text x="1178" y="754" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">0..*</text>
+<text x="812" y="1066" text-anchor="middle" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#65788c" paint-order="stroke" stroke="#ffffff" stroke-width="6" stroke-linejoin="round">«trigger»</text>
+<line x1="1000" y1="1218" x2="1000" y2="1298" stroke="#b08a3e" stroke-width="1.3" stroke-linecap="round" stroke-dasharray="4 5" opacity="0.85"/>
+<path d="M 850 1298 H 1134 L 1150 1314 V 1430 H 850 Z" fill="#fff9e8" stroke="#b08a3e" stroke-width="1.7" stroke-linejoin="round" filter="url(#soft)"/>
+<path d="M 1134 1298 V 1314 H 1150" fill="none" stroke="#b08a3e" stroke-width="1.4"/>
+<text x="866" y="1324" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#7c5c1f">Tablas físicas</text>
+<text x="866" y="1348" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13" fill="#6f5a2c">log_auditoria</text>
+<text x="866" y="1368" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13" fill="#6f5a2c">auditoria_encomienda</text>
+<text x="866" y="1388" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13" fill="#6f5a2c">auditoria_sueldo (sueldo de Empleado)</text>
+<text x="866" y="1408" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13" fill="#6f5a2c">Triggers; sin edición ni borrado.</text>
+<path d="M 440 1196 H 724 L 740 1212 V 1330 H 440 Z" fill="#f8fafc" stroke="#b8c7d8" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M 724 1196 V 1212 H 740" fill="none" stroke="#b8c7d8" stroke-width="1.3"/>
+<text x="456" y="1222" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#3c556e">Valores del dominio</text>
+<text x="456" y="1246" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">estado: Registrado · En tránsito ·</text>
+<text x="456" y="1267" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">En sucursal destino · Entregado</text>
+<text x="456" y="1288" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">severidad: Baja · Media · Alta · Crítica</text>
+<text x="456" y="1309" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">rol: admin · gerente · operador · cliente</text>
+<text x="30" y="1214" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="14.5" fill="#12294a">Capas del modelo</text>
+<rect x="30" y="1230" width="13" height="13" rx="3" fill="#eef4fb" stroke="#2f6cab" stroke-width="1.6"/>
+<text x="51" y="1241" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13.4" fill="#4e6379">Catálogos y seguridad</text>
+<text x="262" y="1241" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.4" fill="#65788c">Usuario · Sucursal</text>
+<rect x="30" y="1253" width="13" height="13" rx="3" fill="#fff3ea" stroke="#c4703a" stroke-width="1.6"/>
+<text x="51" y="1264" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13.4" fill="#4e6379">Operación y seguimiento</text>
+<text x="262" y="1264" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.4" fill="#65788c">Encomienda · Flota</text>
+<rect x="30" y="1276" width="13" height="13" rx="3" fill="#edf7f1" stroke="#2f7d63" stroke-width="1.6"/>
+<text x="51" y="1287" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="13.4" fill="#4e6379">Auditoría y trazabilidad</text>
+<text x="262" y="1287" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.4" fill="#65788c">Auditoría</text>
+<line x1="30" y1="1312" x2="92" y2="1312" stroke="#5c728a" stroke-width="1.7" stroke-linecap="round"/>
+<text x="98" y="1316" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">asociación 1 — 0..*</text>
+<line x1="262" y1="1312" x2="316" y2="1312" stroke="#2f7d63" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="322" y="1316" text-anchor="start" font-family="Excalifont, Segoe UI, sans-serif" font-size="12.8" fill="#4e6379">trigger</text>
+</svg>
