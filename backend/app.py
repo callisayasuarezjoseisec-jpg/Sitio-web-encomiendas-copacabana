@@ -214,13 +214,16 @@ def create_app(config=None):
                 return jsonify(error="La sesión venció. Recarga la página e inténtalo de nuevo."), 403
 
     @app.after_request
+    @app.after_request
     def secure_headers(response):
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
         response.headers["X-Frame-Options"] = "DENY"
         response.headers["Content-Security-Policy"] = (
             "default-src 'self'; script-src 'self'; style-src 'self'; "
-            "img-src 'self' data: https://tile.openstreetmap.org; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+            "img-src 'self' data: https://tile.openstreetmap.org; "
+            "frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; "
+            "object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
         )
         if request.path.startswith("/api/"):
             response.headers["Cache-Control"] = "no-store"
