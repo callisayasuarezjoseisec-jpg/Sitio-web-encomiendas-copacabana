@@ -591,6 +591,16 @@ def create_app(config=None):
                         connection.execute(
                             f"INSERT INTO {kind}({','.join(item)}) VALUES({','.join('?' for _ in item)})",
                             tuple(item.values()))
+            admin_user = os.environ.get("ADMIN_USERNAME")
+            admin_pass = os.environ.get("ADMIN_PASSWORD")
+            if admin_user and admin_pass and not connection.execute(
+                "SELECT 1 FROM users WHERE role='administrador' LIMIT 1"
+             ).fetchone():
+                with connection:
+                    connection.execute(
+                        "INSERT INTO users(username,password_hash,role,display_name) VALUES(?,?,'administrador',?)",
+                             (admin_user.strip(), generate_password_hash(admin_pass), "Administrador General"),
+                )
     from .gps import register_gps
     register_gps(app, db, auth, body)
     return app
